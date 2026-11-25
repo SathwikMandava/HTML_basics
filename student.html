@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            background-color: #FFE5E5;
+            font-family: Arial;
+        }
+
+        h1 {
+            color: #800000;
+        }
+
+        fieldset {
+            border: 2px solid #800000;
+            padding: 15px;
+            margin-bottom: 15px;
+            background-color: #FFFFFF;
+        }
+
+        legend {
+            color: #800000;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        label {
+            font-size: 16px;
+        }
+
+        input, select, textarea {
+            margin-bottom: 10px;
+        }
+
+        button {
+            background-color: #800000;
+            color: white;
+            padding: 7px 15px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #FFB3B3;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            Student Name:
+            <input type="text" placeholder="Enter your name">
+            <br><br>
+
+            Email:
+            <input type="email" placeholder="Enter your email">
+            <br><br>
+
+            Password:
+            <input type="password" placeholder="Enter password">
+            <br><br>
+
+            Age:
+            <input type="number" style="width: 75px;">
+            <br><br>
+
+            Gender:
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <br><br>
+
+            Date of Birth:
+            <input type="date">
+            <br><br>
+
+            Address:
+            <textarea rows="4" cols="35"
+            placeholder="Enter your address"></textarea>
+            <br><br>
+
+            Upload Photo:
+            <input type="file">
+
+        </fieldset>
+
+
+        <fieldset>
+            <legend>Technical Information</legend>
+
+            Skills:
+            <input type="checkbox"> HTML
+            <input type="checkbox"> CSS
+            <input type="checkbox"> JavaScript
+            <br><br>
+
+            Department:
+            <select>
+                <option>Select Department</option>
+                <option>CSE</option>
+                <option>ECE</option>
+                <option>EEE</option>
+                <option>IT</option>
+                <option>Mechanical</option>
+            </select>
+            <br><br>
+
+            Select a Course:
+            <input type="text" placeholder="Enter course name">
+            <br><br>
+
+        </fieldset>
+
+        <button type="submit">Register</button>
+        <button type="reset">Clear</button>
+
+    </form>
+
+</body>
+</html>
